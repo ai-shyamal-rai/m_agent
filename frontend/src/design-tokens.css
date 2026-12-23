@@ -1,0 +1,42 @@
+/* AGENTIC_SDLC_DESIGN_TOKENS: colours, fonts and shapes read from the uploaded design.
+   Written by the platform; the app's own styles use these variables. */
+:root {
+  --design-primary: #2454C6;
+  --design-primary-text: #FFFFFF;
+  --design-secondary: #B94F17;
+  --design-background: #EFF5FF;
+  --design-surface: #FFFFFF;
+  --design-text: #162B4D;
+  --design-muted: #526781;
+  --design-border: #D4E1F2;
+  --design-font: Segoe UI Variable Display, Segoe UI Variable Text, Avenir Next, Segoe UI, system, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --design-heading-font: Century Gothic, Avenir Next, Futura, Segoe UI, sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --design-radius: 24px;
+  --design-space: 8px;
+  --design-font-size: 14px;
+  --design-palette-sidebar: #E4EDFF;
+  --design-palette-sidebar-text: #243B63;
+  --design-h1-size: 28px;
+  --design-h2-size: 20px;
+  --design-h3-size: 16px;
+  --design-body-size: 14px;
+  --design-small-size: 13px;
+  /* The platform's base control styles follow the design. */
+  --ab-accent: var(--design-primary);
+  --ab-accent-ink: var(--design-primary-text);
+  --ab-ink: var(--design-text);
+  --ab-muted: var(--design-muted);
+  --ab-line: var(--design-border);
+  --ab-bg: var(--design-background);
+  --ab-surface: var(--design-surface);
+  --ab-radius: var(--design-radius);
+  font-family: var(--design-font);
+}
+
+:where(h1, h2, h3, h4) { font-family: var(--design-heading-font); }
+:where(h1, h2, h3, h4) { font-weight: 700; }
+:where(h1) { font-size: var(--design-h1-size); }
+:where(h2) { font-size: var(--design-h2-size); }
+:where(h3) { font-size: var(--design-h3-size); }
+:where(body) { font-size: var(--design-body-size); }
+:where(small) { font-size: var(--design-small-size); }
